@@ -17,9 +17,9 @@ FONT={'D':['11110','10001','10001','10001','10001','10001','11110'],'I':['11111'
 lit={(li*6+c,r) for li,ch in enumerate('DINESH') for r,row in enumerate(FONT[ch]) for c,v in enumerate(row) if v=='1'}
 NIGHT='#0f1530'; SH=['#232c52','#2f3f8f','#4656d6','#6f7dff','#a9b2ff']
 pos=lambda c,r:(36+c*22,92+r*22)
-def head(t,s): return T(28,42,t,26,'#fff',700)+T(28,66,s,15,'#aab1d6')
+def head(t,s): return T(28,44,t,32,'#fff',700)+T(28,72,s,18,'#aab1d6')
 # black hole
-b=head('Black hole','my commits get swallowed, then come back as my name')
+b=head('Dinesh Sarikonda','Senior Full-Stack Engineer')
 cx,cy=420,190
 b+=f'<g><circle cx="{cx}" cy="{cy}" r="0" fill="#000" stroke="{CO}" stroke-width="6">'+anim('r','0;0;62;62;0;0','0;0.08;0.2;0.42;0.5;1',10)+'</circle></g>'
 for c in range(35):
